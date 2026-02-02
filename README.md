@@ -143,3 +143,4 @@ Este projeto é de divulgação científica e está disponível gratuitamente.
 
 Versão: 1.0  
 Data: 28 de Janeiro de 2026
+
